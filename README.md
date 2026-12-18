@@ -205,7 +205,7 @@ All 10 selected practical programs are included in the repository, covering two 
 **Gopal Kumar**
 
 B.Tech – Computer Science & Engineering (AI & ML)  
-Rungta University
+Rungta International Skills University
 
 **Roll Number:** RU-25-10529
 
