@@ -1,6 +1,6 @@
 
-# Name: Meraj Husain
-# Roll Number: RU-25-10819
+# Name: Gopal Kumar
+# ERP: RU-25-10529
 # Unit: 2
 # Question: 2.2
 
